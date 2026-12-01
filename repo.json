@@ -1,0 +1,63 @@
+{
+  "repo": "ThinkPad-E-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "ThinkPad E",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ThinkPad E (6 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "thinkpad"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/ThinkPad/E/E14 E15 R14",
+      "slug": "thinkpad-e14-e15-r14-efi",
+      "title_en": "ThinkPad E14 E15 R14",
+      "folder": "ThinkPad-E14-E15-R14",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/E/E450",
+      "slug": "thinkpad-e450-efi",
+      "title_en": "ThinkPad E450",
+      "folder": "ThinkPad-E450",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/E/E470 - E470c - E570 - E570c",
+      "slug": "thinkpad-e470-e470c-e570-e570c-efi",
+      "title_en": "ThinkPad E470 - E470c - E570 - E570c",
+      "folder": "ThinkPad-E470-E470c-E570-E570c",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/E/E480 - E580 - R480",
+      "slug": "thinkpad-e480-e580-r480-efi",
+      "title_en": "ThinkPad E480 - E580 - R480",
+      "folder": "ThinkPad-E480-E580-R480",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/E/Edge E431",
+      "slug": "thinkpad-edge-e431-efi",
+      "title_en": "ThinkPad Edge E431",
+      "folder": "ThinkPad-Edge-E431",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/E/Edge E440",
+      "slug": "thinkpad-edge-e440-efi",
+      "title_en": "ThinkPad Edge E440",
+      "folder": "ThinkPad-Edge-E440",
+      "version": "1.0.8"
+    }
+  ]
+}
