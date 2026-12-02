@@ -17,12 +17,12 @@
 
 ## Supported Models
 
-- **ThinkPad E14 E15 R14** — [EFI Download](https://github.com/ocboot/ThinkPad-E-Hackintosh-EFI/releases/download/latest/ThinkPad-E14-E15-R14-EFI.7z) · [Details](https://ocboot.com/thinkpad-e14-e15-r14-efi/)
-- **ThinkPad E450** — [EFI Download](https://github.com/ocboot/ThinkPad-E-Hackintosh-EFI/releases/download/latest/ThinkPad-E450-EFI.7z) · [Details](https://ocboot.com/thinkpad-e450-efi/)
-- **ThinkPad E470 - E470c - E570 - E570c** — [EFI Download](https://github.com/ocboot/ThinkPad-E-Hackintosh-EFI/releases/download/latest/ThinkPad-E470-E470c-E570-E570c-EFI.7z) · [Details](https://ocboot.com/thinkpad-e470-e470c-e570-e570c-efi/)
-- **ThinkPad E480 - E580 - R480** — [EFI Download](https://github.com/ocboot/ThinkPad-E-Hackintosh-EFI/releases/download/latest/ThinkPad-E480-E580-R480-EFI.7z) · [Details](https://ocboot.com/thinkpad-e480-e580-r480-efi/)
-- **ThinkPad Edge E431** — [EFI Download](https://github.com/ocboot/ThinkPad-E-Hackintosh-EFI/releases/download/latest/ThinkPad-Edge-E431-EFI.7z) · [Details](https://ocboot.com/thinkpad-edge-e431-efi/)
-- **ThinkPad Edge E440** — [EFI Download](https://github.com/ocboot/ThinkPad-E-Hackintosh-EFI/releases/download/latest/ThinkPad-Edge-E440-EFI.7z) · [Details](https://ocboot.com/thinkpad-edge-e440-efi/)
+- **ThinkPad E14 E15 R14** — [EFI Download](https://github.com/ocboot/ThinkPad-E-Hackintosh-EFI/releases/download/latest/ThinkPad-E14-E15-R14-EFI.7z) · [Details](https://ocboot.com/thinkpad-e14-e15-r14-hackintosh-efi/)
+- **ThinkPad E450** — [EFI Download](https://github.com/ocboot/ThinkPad-E-Hackintosh-EFI/releases/download/latest/ThinkPad-E450-EFI.7z) · [Details](https://ocboot.com/thinkpad-e450-hackintosh-efi/)
+- **ThinkPad E470 - E470c - E570 - E570c** — [EFI Download](https://github.com/ocboot/ThinkPad-E-Hackintosh-EFI/releases/download/latest/ThinkPad-E470-E470c-E570-E570c-EFI.7z) · [Details](https://ocboot.com/thinkpad-e470-e470c-e570-e570c-hackintosh-efi/)
+- **ThinkPad E480 - E580 - R480** — [EFI Download](https://github.com/ocboot/ThinkPad-E-Hackintosh-EFI/releases/download/latest/ThinkPad-E480-E580-R480-EFI.7z) · [Details](https://ocboot.com/thinkpad-e480-e580-r480-hackintosh-efi/)
+- **ThinkPad Edge E431** — [EFI Download](https://github.com/ocboot/ThinkPad-E-Hackintosh-EFI/releases/download/latest/ThinkPad-Edge-E431-EFI.7z) · [Details](https://ocboot.com/thinkpad-edge-e431-hackintosh-efi/)
+- **ThinkPad Edge E440** — [EFI Download](https://github.com/ocboot/ThinkPad-E-Hackintosh-EFI/releases/download/latest/ThinkPad-Edge-E440-EFI.7z) · [Details](https://ocboot.com/thinkpad-edge-e440-hackintosh-efi/)
 
 ## Installation Guide
 
